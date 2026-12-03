@@ -2455,6 +2455,18 @@ h4 {
     mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.45) 28%, #000 62%);
 }
 
+/* fondale discreto: piu' tenue nelle testate e nel pie' di pagina */
+.home-hero .rete-cosmica {
+    opacity: 0.75;
+}
+
+.page-hero .rete-cosmica,
+.cv-hero .rete-cosmica,
+.post-header .rete-cosmica,
+.site-footer .rete-cosmica {
+    opacity: 0.5;
+}
+
 /* apertura della home: si puo' toccare e trascinare la rete */
 .home-hero {
     touch-action: pan-y;

@@ -1,8 +1,8 @@
 "use strict";
 
 /* =====================================================================
-   Rete cosmica (v2): sfondo dell'apertura, delle testate e del pie' di
-   pagina. Le galassie stanno su pareti e filamenti attorno a grandi
+   Rete cosmica (v4, discreta): sfondo dell'apertura, delle testate e del
+   pie' di pagina. Le galassie stanno su pareti e filamenti attorno a grandi
    vuoti, come nelle simulazioni cosmologiche; il volume ruota lentamente.
    I collegamenti fra galassie vicine formano una rete su cui ogni tanto
    si propaga un segnale a cascata, come in una rete neurale.
@@ -73,7 +73,7 @@
             for (let i = 0; i < M; i++) seeds.push([(rnd() * 2 - 1) * BX * 1.15, (rnd() * 2 - 1) * BY * 1.3, (rnd() * 2 - 1) * BZ * 1.15]);
 
             const scale = Math.min(1.3, Math.max(0.35, st.w / 1440));
-            const N = Math.round(4600 * opt.dens * scale);
+            const N = Math.round(2600 * opt.dens * scale);
             const P = new Float32Array(N * 3);
             const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
             const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -109,7 +109,7 @@
             }
 
             /* collegamenti fra galassie vicine, calcolati una volta sola */
-            const R = 0.085, R2 = R * R;
+            const R = 0.12, R2 = R * R;
             const grid = new Map();
             const key = (x, y, z) => x + "," + y + "," + z;
             for (let i = 0; i < N; i++) {
@@ -171,7 +171,7 @@
             if (start < 0) return;
             const red = forceRed != null ? forceRed : (opt.rosso && Math.random() < 0.5);
             const hop = 0.24;
-            const H = big ? 20 : 16, MAXA = big ? 170 : 110;
+            const H = big ? 14 : 10, MAXA = big ? 60 : 30;
             const acts = [];
             const seen = new Set([start]);
             let front = [start];
@@ -180,7 +180,7 @@
                 for (const i of front) {
                     const nb = st.adj[i].filter((j) => !seen.has(j));
                     nb.sort(() => Math.random() - 0.5);
-                    for (const j of nb.slice(0, h < 2 ? 3 : (big || Math.random() < 0.5 ? 2 : 1))) {
+                    for (const j of nb.slice(0, h < 1 ? 2 : (big && Math.random() < 0.5 ? 2 : 1))) {
                         seen.add(j);
                         acts.push({ i, j, t0: now + h * hop });
                         next.push(j);
@@ -229,47 +229,9 @@
                 pd[i] = Math.max(0.12, Math.min(1, (1.9 - z2) / 3.6));
             }
 
-            /* collegamenti, in tre livelli di profondita' */
-            const E = st.E;
-            const LMAX2 = 22 * 22;
-            const BR = st.bright;
-            ctx.lineWidth = 0.6;
-            ctx.lineCap = "round";
-            ctx.lineJoin = "round";
-            const levels = [[0.6, 0.8, 0.03], [0.8, 1.01, 0.055]];
-            for (const [lo, hi, al] of levels) {
-                ctx.beginPath();
-                for (let e = 0; e < E.length; e += 2) {
-                    const i = E[e], j = E[e + 1];
-                    const d = Math.min(pd[i], pd[j]);
-                    if (d < lo || d >= hi) continue;
-                    if (BR[i] + BR[j] < 1.1) continue;
-                    const ex = px[i] - px[j], ey = py[i] - py[j];
-                    if (ex * ex + ey * ey > LMAX2) continue;
-                    ctx.moveTo(px[i], py[i]);
-                    ctx.lineTo(px[j], py[j]);
-                }
-                ctx.strokeStyle = "rgba(255,255,255," + al + ")";
-                ctx.stroke();
-            }
-
-            /* luce intorno al cursore */
+            /* nessuna linea: la rete resta invisibile, si vedono solo le galassie */
             const hv = st.hover;
             const HR = 150;
-            if (hv) {
-                ctx.beginPath();
-                for (let e = 0; e < E.length; e += 2) {
-                    const i = E[e], j = E[e + 1];
-                    const dx = px[i] - hv.x, dy = py[i] - hv.y;
-                    if (dx * dx + dy * dy > HR * HR) continue;
-                    const ex = px[i] - px[j], ey = py[i] - py[j];
-                    if (ex * ex + ey * ey > LMAX2) continue;
-                    ctx.moveTo(px[i], py[i]);
-                    ctx.lineTo(px[j], py[j]);
-                }
-                ctx.strokeStyle = "rgba(255,255,255,0.08)";
-                ctx.stroke();
-            }
 
             /* galassie */
             ctx.globalCompositeOperation = "lighter";
@@ -280,52 +242,43 @@
                 let boost = 1;
                 if (hv) {
                     const dx = x - hv.x, dy = y - hv.y, dd = dx * dx + dy * dy;
-                    if (dd < HR * HR) boost = 1 + 1.6 * (1 - Math.sqrt(dd) / HR);
+                    if (dd < HR * HR) boost = 1 + 0.9 * (1 - Math.sqrt(dd) / HR);
                 }
-                const rad = (0.35 + 0.9 * b) * (0.5 + 0.7 * d) * (boost > 1 ? 1 + (boost - 1) * 0.35 : 1);
-                const al = Math.min(1, (0.38 + 0.85 * b) * d * boost);
-                const sz = rad * 5.5;
+                const rad = (0.35 + 0.7 * b) * (0.5 + 0.6 * d);
+                const al = Math.min(0.6, (0.16 + 0.42 * b) * d * boost);
+                const sz = rad * 4.5;
                 ctx.globalAlpha = al;
                 ctx.drawImage(SW, x - sz / 2, y - sz / 2, sz, sz);
                 ctx.globalAlpha = 1;
-                if (b > 0.75 && d > 0.45) {
-                    const g = rad * 14;
-                    ctx.globalAlpha = 0.07 * d;
-                    ctx.drawImage(SW, x - g / 2, y - g / 2, g, g);
-                    ctx.globalAlpha = 1;
-                }
             }
 
             /* segnali a cascata */
             if (!reduce) {
                 if (now > st.nextCascade && st.cascades.length < 2) {
                     spawnCascade(now);
-                    st.nextCascade = now + 3.5 + Math.random() * 3.5;
+                    st.nextCascade = now + 6 + Math.random() * 4;
                 }
                 const flash = st.flash, fred = st.flashRed;
-                ctx.lineWidth = 1.2;
                 for (const cas of st.cascades) {
-                    const col = cas.red ? "200,54,60" : "255,255,255";
+                    const spr = cas.red ? SR : SW;
                     for (const a of cas.acts) {
                         const p = (now - a.t0) / 0.6;
-                        if (p <= 0) continue;
-                        const life = 1 - Math.min(1, Math.max(0, (now - a.t0 - 0.6) / 1.6));
-                        if (life <= 0) continue;
-                        const f = Math.min(1, p);
-                        const x0 = px[a.i], y0 = py[a.i];
-                        ctx.strokeStyle = "rgba(" + col + "," + (0.55 * life).toFixed(3) + ")";
-                        ctx.beginPath();
-                        ctx.moveTo(x0, y0);
-                        ctx.lineTo(x0 + (px[a.j] - x0) * f, y0 + (py[a.j] - y0) * f);
-                        ctx.stroke();
-                        if (p >= 1 && !a.done) { a.done = true; flash[a.j] = 1; fred[a.j] = cas.red ? 1 : 0; }
+                        if (p <= 0 || p >= 1) {
+                            if (p >= 1 && !a.done) { a.done = true; flash[a.j] = 1; fred[a.j] = cas.red ? 1 : 0; }
+                            continue;
+                        }
+                        const x = px[a.i] + (px[a.j] - px[a.i]) * p;
+                        const y = py[a.i] + (py[a.j] - py[a.i]) * p;
+                        ctx.globalAlpha = 0.5 * Math.sin(Math.PI * p) + 0.15;
+                        ctx.drawImage(spr, x - 5, y - 5, 10, 10);
+                        ctx.globalAlpha = 1;
                     }
                 }
                 st.cascades = st.cascades.filter((cas) => now < cas.end);
                 for (let i = 0; i < N; i++) {
                     if (flash[i] < 0.02) continue;
-                    const g = 8 + 12 * flash[i];
-                    ctx.globalAlpha = 0.55 * flash[i];
+                    const g = 6 + 8 * flash[i];
+                    ctx.globalAlpha = 0.4 * flash[i];
                     ctx.drawImage(fred[i] ? SR : SW, px[i] - g / 2, py[i] - g / 2, g, g);
                     ctx.globalAlpha = 1;
                     flash[i] *= Math.pow(0.4, dt);
@@ -339,9 +292,9 @@
                 for (const rg of st.rings) {
                     const p = (now - rg.t0) / 1.8;
                     if (p >= 1) continue;
-                    ctx.strokeStyle = "rgba(" + (rg.red ? "200,54,60" : "255,255,255") + "," + (0.55 * (1 - p)).toFixed(3) + ")";
+                    ctx.strokeStyle = "rgba(" + (rg.red ? "200,54,60" : "255,255,255") + "," + (0.35 * (1 - p)).toFixed(3) + ")";
                     ctx.beginPath();
-                    ctx.arc(rg.x, rg.y, 8 + 150 * (1 - Math.pow(1 - p, 2)), 0, 6.283);
+                    ctx.arc(rg.x, rg.y, 6 + 90 * (1 - Math.pow(1 - p, 2)), 0, 6.283);
                     ctx.stroke();
                 }
                 st.rings = st.rings.filter((rg) => now - rg.t0 < 1.8);
