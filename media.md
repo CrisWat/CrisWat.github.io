@@ -3,8 +3,8 @@ layout: page
 title: "Media"
 permalink: /media/
 eyebrow: "Per giornalisti e redazioni"
-description: "Biografia, foto e interventi in TV di Cristiano Fanelli, analista di intelligence e astrofisico. Materiali per giornalisti e redazioni."
-intro: "Biografia, foto e interventi. Per interviste e richieste di commento puoi scrivermi direttamente."
+description: "Biografia e interventi in TV di Cristiano Fanelli, analista di intelligence e astrofisico. Materiali per giornalisti e redazioni."
+intro: "Biografia e interventi. Per interviste e richieste di commento puoi scrivermi direttamente."
 ---
 
 ## Biografia breve
@@ -39,19 +39,6 @@ Come analista si occupa di sicurezza dello spazio, tecnologie emergenti e intell
 </div>
 
 Il video parte dall'intervento, a 1:48:57. [Guardalo su YouTube](https://www.youtube.com/watch?v=RqwgFu3aW_w&t=6537s).
-
-## Foto
-
-<div class="media-photos">
-    <figure>
-        <a href="{{ '/assets/images/stampa/cristiano-fanelli-ritratto.jpg' | relative_url }}" download><img src="{{ '/assets/images/ritratto-cristiano-fanelli.jpg' | relative_url }}" alt="Cristiano Fanelli, ritratto" width="900" height="1125" loading="lazy" decoding="async"></a>
-        <figcaption>Ritratto · <a href="{{ '/assets/images/stampa/cristiano-fanelli-ritratto.jpg' | relative_url }}" download>scarica (1080 × 1350)</a></figcaption>
-    </figure>
-    <figure>
-        <a href="{{ '/assets/images/stampa/cristiano-fanelli-studio.jpg' | relative_url }}" download><img src="{{ '/assets/images/canale-122-studio.jpg' | relative_url }}" alt="Cristiano Fanelli in studio televisivo" width="1350" height="900" loading="lazy" decoding="async" style="object-position: 62% 20%"></a>
-        <figcaption>In studio · <a href="{{ '/assets/images/stampa/cristiano-fanelli-studio.jpg' | relative_url }}" download>scarica (1440 × 1024)</a></figcaption>
-    </figure>
-</div>
 
 <div class="page-links">
     <a class="button button-red" href="{{ '/contatti/' | relative_url }}">Scrivimi</a>
