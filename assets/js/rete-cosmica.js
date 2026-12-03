@@ -29,7 +29,8 @@
         const g = c.getContext("2d");
         const grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
         grd.addColorStop(0, "rgba(" + rgb + ",1)");
-        grd.addColorStop(0.25, "rgba(" + rgb + ",0.35)");
+        grd.addColorStop(0.18, "rgba(" + rgb + ",0.55)");
+        grd.addColorStop(0.45, "rgba(" + rgb + ",0.12)");
         grd.addColorStop(1, "rgba(" + rgb + ",0)");
         g.fillStyle = grd;
         g.fillRect(0, 0, 64, 64);
@@ -169,7 +170,7 @@
             }
             if (start < 0) return;
             const red = forceRed != null ? forceRed : (opt.rosso && Math.random() < 0.5);
-            const hop = 0.11;
+            const hop = 0.24;
             const H = big ? 20 : 16, MAXA = big ? 170 : 110;
             const acts = [];
             const seen = new Set([start]);
@@ -189,7 +190,7 @@
             }
             st.flash[start] = 1;
             st.flashRed[start] = red ? 1 : 0;
-            st.cascades.push({ acts, red, end: now + H * hop + 1.2 });
+            st.cascades.push({ acts, red, end: now + H * hop + 2.4 });
             if (st.cascades.length > 6) st.cascades.shift();
         }
 
@@ -208,9 +209,9 @@
 
             /* rotazione lenta, piu' l'eventuale spinta data trascinando */
             st.spinV *= Math.pow(0.08, dt);
-            st.angle += dt * 0.035 + st.spinV * dt;
+            st.angle += dt * 0.014 + st.spinV * dt;
             const A = st.angle;
-            const T = 0.38 + Math.sin(now * 0.05) * 0.04;
+            const T = 0.38 + Math.sin(now * 0.025) * 0.04;
             const ca = Math.cos(A), sa = Math.sin(A), ct = Math.cos(T), stt = Math.sin(T);
             const cx = w * 0.58, cy = h * 0.5;
             const S = Math.max(w * 0.34, h * 0.55);
@@ -230,14 +231,21 @@
 
             /* collegamenti, in tre livelli di profondita' */
             const E = st.E;
-            ctx.lineWidth = 0.7;
-            const levels = [[0, 0.45, 0.06], [0.45, 0.72, 0.13], [0.72, 1.01, 0.22]];
+            const LMAX2 = 22 * 22;
+            const BR = st.bright;
+            ctx.lineWidth = 0.6;
+            ctx.lineCap = "round";
+            ctx.lineJoin = "round";
+            const levels = [[0.6, 0.8, 0.03], [0.8, 1.01, 0.055]];
             for (const [lo, hi, al] of levels) {
                 ctx.beginPath();
                 for (let e = 0; e < E.length; e += 2) {
                     const i = E[e], j = E[e + 1];
                     const d = Math.min(pd[i], pd[j]);
                     if (d < lo || d >= hi) continue;
+                    if (BR[i] + BR[j] < 1.1) continue;
+                    const ex = px[i] - px[j], ey = py[i] - py[j];
+                    if (ex * ex + ey * ey > LMAX2) continue;
                     ctx.moveTo(px[i], py[i]);
                     ctx.lineTo(px[j], py[j]);
                 }
@@ -254,10 +262,12 @@
                     const i = E[e], j = E[e + 1];
                     const dx = px[i] - hv.x, dy = py[i] - hv.y;
                     if (dx * dx + dy * dy > HR * HR) continue;
+                    const ex = px[i] - px[j], ey = py[i] - py[j];
+                    if (ex * ex + ey * ey > LMAX2) continue;
                     ctx.moveTo(px[i], py[i]);
                     ctx.lineTo(px[j], py[j]);
                 }
-                ctx.strokeStyle = "rgba(255,255,255,0.22)";
+                ctx.strokeStyle = "rgba(255,255,255,0.08)";
                 ctx.stroke();
             }
 
@@ -273,11 +283,14 @@
                     if (dd < HR * HR) boost = 1 + 1.6 * (1 - Math.sqrt(dd) / HR);
                 }
                 const rad = (0.35 + 0.9 * b) * (0.5 + 0.7 * d) * (boost > 1 ? 1 + (boost - 1) * 0.35 : 1);
-                ctx.fillStyle = "rgba(255,255,255," + Math.min(1, (0.22 + 0.75 * b) * d * boost).toFixed(3) + ")";
-                ctx.fillRect(x - rad, y - rad, rad * 2, rad * 2);
+                const al = Math.min(1, (0.38 + 0.85 * b) * d * boost);
+                const sz = rad * 5.5;
+                ctx.globalAlpha = al;
+                ctx.drawImage(SW, x - sz / 2, y - sz / 2, sz, sz);
+                ctx.globalAlpha = 1;
                 if (b > 0.75 && d > 0.45) {
-                    const g = rad * 12;
-                    ctx.globalAlpha = 0.09 * d;
+                    const g = rad * 14;
+                    ctx.globalAlpha = 0.07 * d;
                     ctx.drawImage(SW, x - g / 2, y - g / 2, g, g);
                     ctx.globalAlpha = 1;
                 }
@@ -285,22 +298,22 @@
 
             /* segnali a cascata */
             if (!reduce) {
-                if (now > st.nextCascade && st.cascades.length < 3) {
+                if (now > st.nextCascade && st.cascades.length < 2) {
                     spawnCascade(now);
-                    st.nextCascade = now + 1.6 + Math.random() * 1.8;
+                    st.nextCascade = now + 3.5 + Math.random() * 3.5;
                 }
                 const flash = st.flash, fred = st.flashRed;
-                ctx.lineWidth = 1.1;
+                ctx.lineWidth = 1.2;
                 for (const cas of st.cascades) {
                     const col = cas.red ? "200,54,60" : "255,255,255";
                     for (const a of cas.acts) {
-                        const p = (now - a.t0) / 0.3;
+                        const p = (now - a.t0) / 0.6;
                         if (p <= 0) continue;
-                        const life = 1 - Math.min(1, Math.max(0, (now - a.t0 - 0.3) / 0.9));
+                        const life = 1 - Math.min(1, Math.max(0, (now - a.t0 - 0.6) / 1.6));
                         if (life <= 0) continue;
                         const f = Math.min(1, p);
                         const x0 = px[a.i], y0 = py[a.i];
-                        ctx.strokeStyle = "rgba(" + col + "," + (0.7 * life).toFixed(3) + ")";
+                        ctx.strokeStyle = "rgba(" + col + "," + (0.55 * life).toFixed(3) + ")";
                         ctx.beginPath();
                         ctx.moveTo(x0, y0);
                         ctx.lineTo(x0 + (px[a.j] - x0) * f, y0 + (py[a.j] - y0) * f);
@@ -311,11 +324,11 @@
                 st.cascades = st.cascades.filter((cas) => now < cas.end);
                 for (let i = 0; i < N; i++) {
                     if (flash[i] < 0.02) continue;
-                    const g = 7 + 11 * flash[i];
-                    ctx.globalAlpha = 0.65 * flash[i];
+                    const g = 8 + 12 * flash[i];
+                    ctx.globalAlpha = 0.55 * flash[i];
                     ctx.drawImage(fred[i] ? SR : SW, px[i] - g / 2, py[i] - g / 2, g, g);
                     ctx.globalAlpha = 1;
-                    flash[i] *= Math.pow(0.15, dt);
+                    flash[i] *= Math.pow(0.4, dt);
                 }
             }
             ctx.globalCompositeOperation = "source-over";
@@ -324,14 +337,14 @@
             if (st.rings.length) {
                 ctx.lineWidth = 1;
                 for (const rg of st.rings) {
-                    const p = (now - rg.t0) / 1.1;
+                    const p = (now - rg.t0) / 1.8;
                     if (p >= 1) continue;
                     ctx.strokeStyle = "rgba(" + (rg.red ? "200,54,60" : "255,255,255") + "," + (0.55 * (1 - p)).toFixed(3) + ")";
                     ctx.beginPath();
                     ctx.arc(rg.x, rg.y, 8 + 150 * (1 - Math.pow(1 - p, 2)), 0, 6.283);
                     ctx.stroke();
                 }
-                st.rings = st.rings.filter((rg) => now - rg.t0 < 1.1);
+                st.rings = st.rings.filter((rg) => now - rg.t0 < 1.8);
             }
             st.drawn = true;
         }
@@ -368,7 +381,7 @@
                 if (Math.abs(e.clientX - d.x0) > 6) d.moved = true;
                 if (d.moved) {
                     st.angle += dx * 0.004;
-                    st.spinV = dx * 0.004 * 30;
+                    st.spinV = dx * 0.004 * 20;
                 }
             });
             host.addEventListener("pointerup", (e) => {
