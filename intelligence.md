@@ -3,7 +3,7 @@ layout: page
 title: "Spazio, sicurezza e autonomia europea"
 permalink: /spazio-e-sicurezza/
 redirect_from: /intelligence/
-section: /ricerca/
+section: /analisi-e-formazione/
 eyebrow: "Spazio e sicurezza"
 description: "Satelliti, detriti e infrastrutture spaziali da cui dipende la vita quotidiana: come proteggerli in una cornice europea e per scopi pacifici."
 intro: "Navigatore, previsioni meteo, comunicazioni, soccorsi: ogni giorno usiamo servizi che dipendono dai satelliti. Studio come proteggerli e come evitare che l'Europa dipenda da altri."
@@ -32,6 +32,6 @@ Le tecnologie a doppio uso, come i satelliti per le comunicazioni, la navigazion
 
 - **DOMìNI, Scuola di Analisi Geopolitica** del Centro Studi AMIStaDeS: ho ideato il diploma in Space Intelligence e insegno geopolitica dello spazio, intelligence ed economia dello spazio (Space Economy).
 - **Centro Studi AMIStaDeS**, centro studi indipendente di analisi geopolitica e relazioni internazionali: ho svolto attività di analisi e formazione e ho curato un modulo sulle tecniche di analisi strutturata per il progetto europeo Erasmus+ ANALYST.
-- **AIAIG, Associazione Italiana Analisti di Intelligence e Geopolitica**: associazione professionale dedicata alla formazione e alla tutela degli analisti. Sono consigliere direttivo, con delega alla Segreteria Associati, e ho fondato e coordino il gruppo Space Intelligence.
+- **AIAIG, Associazione Italiana Analisti di Intelligence e Geopolitica**: associazione professionale dedicata alla formazione e alla tutela degli analisti. Da novembre 2026 ne sono presidente. Prima ero nel consiglio direttivo, dove ho fondato il gruppo Space Intelligence.
 
 Su questi temi faccio formazione e analisi anche per enti e organizzazioni: [Analisi e formazione](/analisi-e-formazione/).

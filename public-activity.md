@@ -6,7 +6,7 @@ redirect_from: /attivita-pubblica/
 section: /chi-sono/
 eyebrow: "Impegno pubblico"
 description: "L'impegno civico di Cristiano Fanelli: proposte sull'intelligenza artificiale (IDIA), processi partecipativi (NOVA), attivismo per clima e ricerca, rappresentanza, volontariato e divulgazione."
-intro: "Credo nella partecipazione: le scelte pubbliche migliori nascono quando si ascoltano le persone, le si coinvolge e si costruiscono proposte insieme a loro."
+intro: "Percorsi partecipativi, attività civiche, rappresentanza e volontariato: qui trovi quello che ho fatto fuori dal lavoro."
 ---
 
 ## Partecipazione e proposte
@@ -40,6 +40,6 @@ Faccio volontariato dal 2008: prima con Special Olympics a Roma, per l'inclusion
 Scrivo su **Rivista Futura**, sulla rivista **HegoMag** e su quaderni di analisi geopolitica, per rendere accessibili temi tecnici complessi e mostrare cosa significano per la vita di tutti. Faccio divulgazione e sensibilizzazione ambientale nelle scuole medie e superiori. Gli articoli sono raccolti in [Scritti](/scritti/).
 
 <div class="page-links">
-    <a class="button button-primary" href="{{ '/idee/' | relative_url }}">Le mie idee <span class="arrow" aria-hidden="true">→</span></a>
+    <a class="button button-primary" href="{{ '/chi-sono/' | relative_url }}">Chi sono</a>
     <a class="button button-secondary" href="{{ '/contatti/' | relative_url }}">Invitami a un incontro</a>
 </div>

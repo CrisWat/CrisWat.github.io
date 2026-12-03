@@ -4,8 +4,8 @@ title: "Chi sono"
 permalink: /chi-sono/
 redirect_from: /about/
 eyebrow: "Chi sono"
-description: "Cristiano Fanelli, astrofisico e ricercatore INAF a Bologna, analista di intelligence: percorso, lavoro, impegno pubblico e valori."
-intro: "Sono romano e vengo da una famiglia semplice, dove nulla è mai stato dato per scontato. Nel 2011 sono arrivato a Bologna per studiare, grazie ai sacrifici dei miei genitori. Per contribuire a mantenermi, la sera lavoravo dietro un bancone, servendo birre e spritz. Oggi sono astrofisico all'INAF e analista di intelligence, ma non ho dimenticato da dove vengo. So quanto devo ai sacrifici della mia famiglia, e so che non tutti hanno la possibilità di ricevere lo stesso sostegno. Per questo credo in un Paese dove il diritto di costruirsi un futuro non debba dipendere dalle possibilità economiche della propria famiglia. Dove siano le istituzioni a garantire a ciascuno le opportunità di studiare, crescere e realizzarsi, senza lasciare nessuno indietro."
+description: "Cristiano Fanelli, presidente di AIAIG e ricercatore all'INAF di Bologna: percorso, lavoro e impegno pubblico."
+intro: "Sono romano e vengo da una famiglia semplice. Nel 2011 sono arrivato a Bologna per studiare, grazie ai sacrifici dei miei genitori, e la sera lavoravo dietro un bancone servendo birre e spritz. Oggi sono presidente di AIAIG e ricercatore all'INAF."
 ---
 
 ## Il mio percorso
@@ -23,29 +23,30 @@ Nel frattempo ho lavorato al CINECA sul supercalcolo e sono entrato all'INAF: pr
 
 ## Cosa faccio oggi
 
+- **AIAIG.** Da novembre 2026 sono presidente di AIAIG, l'Associazione Italiana Analisti di Intelligence e Geopolitica. Prima ero nel consiglio direttivo, con la delega alla Segreteria Associati, e lì ho fondato il gruppo Space Intelligence.
 - **Ricerca.** Sviluppo reti neurali che leggono gli spettri delle stelle, cioè la loro luce scomposta nei colori, per ricavarne composizione chimica, temperatura e altre proprietà. Sono responsabile scientifico di un progetto INAF su questi metodi.
 - **Spazio e sicurezza.** Studio come osservare e proteggere satelliti e infrastrutture spaziali.
-- **Analisi e formazione.** Sono analista e formatore su space economy, istituzioni e politiche spaziali, tecnologie emergenti e droni, teoria dell'intelligence e tecniche di analisi strutturata. Ho ideato il diploma in Space Intelligence della scuola DOMìNI, dove insegno geopolitica dello spazio, intelligence e Space Economy, e sono consigliere direttivo dell'AIAIG, dove ho fondato il gruppo Space Intelligence. [Leggi di più](/analisi-e-formazione/).
+- **Analisi e formazione.** Sono analista e formatore su space economy, istituzioni e politiche spaziali, tecnologie emergenti e droni, teoria dell'intelligence e tecniche di analisi strutturata. Ho ideato il diploma in Space Intelligence della scuola DOMìNI, dove insegno geopolitica dello spazio, intelligence e Space Economy. [Leggi di più](/analisi-e-formazione/).
 - **Divulgazione.** Scrivo su Rivista Futura e HegoMag, faccio didattica all'Università di Bologna e divulgazione ambientale nelle scuole medie e superiori.
-- **Partecipazione.** Ho coordinato, come esperto, il tavolo su ricerca, sviluppo e investimenti di IDIA e contribuito a scriverne il documento finale sull'intelligenza artificiale. Sono stato facilitatore del percorso partecipativo NOVA a Bologna. [Leggi di più](/impegno-pubblico/).
 
-## Fuori dal lavoro
+## In cosa credo
 
-Faccio volontariato dal 2008: prima con Special Olympics a Roma, poi alla Certosa di Bologna, per la cura e la valorizzazione del cimitero monumentale. Dal 2020 partecipo ad attività civiche e ambientali con Youth4Climate e ADI. Sono stato rappresentante d'istituto alle superiori e, durante il dottorato, rappresentante di studenti e dottorandi in Giunta e Consiglio di Dipartimento. Sono iscritto all'ADI, l'Associazione Dottorandi e Dottori di Ricerca in Italia.
+<div class="callout">
+<p>Tutto ciò che faccio lo faccio per costruire il mondo che meritiamo. Un mondo in cui i giovani non abbiano paura del futuro, in cui le donne possano camminare per strada da sole la sera e sentirsi sicure, in cui ricercatori e insegnanti siano valorizzati più dei manager che si arricchiscono sulle spalle di lavoratori sottopagati. Un mondo in cui la cultura e la conoscenza valgano più del denaro.</p>
+</div>
 
-## Perché mi impegno
+So quanto devo ai sacrifici della mia famiglia, e so che non tutti hanno lo stesso sostegno. Per questo credo che la possibilità di studiare e di costruirsi un futuro non debba dipendere dal reddito dei genitori.
 
-Mi impegno perché credo che le scelte pubbliche debbano tornare a occuparsi delle persone e dei loro problemi reali. Da ricercatore, vedo ogni giorno quanto talento e quante opportunità sprechiamo per mancanza di una visione del futuro.
+## Impegno civico
 
-Credo in un Paese che investa nella conoscenza, garantisca dignità al lavoro e non lasci indietro nessuno. Per me impegnarsi significa ascoltare, partecipare e provare a cambiare concretamente le cose, non limitarsi a criticarle.
-
-## I miei valori
-
-- **Giustizia**, perché le opportunità non devono dipendere dalle condizioni in cui nasciamo.
-- **Conoscenza**, perché credo nella scienza, nell'istruzione e nel pensiero critico come strumenti di emancipazione e progresso.
-- **Responsabilità**, perché ogni scelta che facciamo oggi ha conseguenze sulla società che lasceremo ai nostri figli e nipoti.
+- **Dal 2008** faccio volontariato: prima con Special Olympics a Roma, poi alla Certosa di Bologna, per la cura del cimitero monumentale.
+- **Alle superiori** sono stato rappresentante d'istituto.
+- **Dal 2019 al 2022** sono stato rappresentante di studenti e dottorandi nella Giunta e nel Consiglio del Dipartimento di Fisica e Astronomia dell'Università di Bologna.
+- **Dal 2020** partecipo ad attività civiche e ambientali con Youth4Climate e con l'ADI, l'Associazione Dottorandi e Dottori di Ricerca in Italia.
+- **Nel 2023** ho coordinato, come esperto, il tavolo su ricerca, sviluppo e investimenti di IDIA, Dentro l'Intelligenza Artificiale, e ho contribuito a scriverne il documento finale.
+- **A Bologna** sono stato facilitatore del percorso partecipativo NOVA.
 
 <div class="page-links">
-    <a class="button button-primary" href="{{ '/idee/' | relative_url }}">Le mie idee <span class="arrow" aria-hidden="true">→</span></a>
-    <a class="button button-secondary" href="{{ '/cv/' | relative_url }}">Curriculum completo</a>
+    <a class="button button-primary" href="{{ '/cv/' | relative_url }}">Curriculum completo</a>
+    <a class="button button-secondary" href="{{ '/impegno-pubblico/' | relative_url }}">Impegno pubblico</a>
 </div>

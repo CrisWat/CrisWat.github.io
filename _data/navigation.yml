@@ -1,20 +1,17 @@
-- title: "Idee"
-  url: "/idee/"
-
-- title: "Strumenti"
-  url: "/strumenti/"
-
 - title: "Chi sono"
   url: "/chi-sono/"
 
-- title: "Ricerca e lavoro"
+- title: "Ricerca"
   url: "/ricerca/"
+
+- title: "Analisi e formazione"
+  url: "/analisi-e-formazione/"
 
 - title: "Scritti"
   url: "/scritti/"
 
-- title: "Blog"
-  url: "/blog/"
+- title: "Media"
+  url: "/media/"
 
 - title: "Contatti"
   url: "/contatti/"

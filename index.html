@@ -1,207 +1,81 @@
 ---
 layout: default
 title: "Cristiano Fanelli"
-description: "Cristiano Fanelli, astrofisico e ricercatore INAF a Bologna, analista di intelligence. Il futuro non si subisce, si costruisce insieme: conoscenza, giustizia sociale e responsabilità."
+description: "Cristiano Fanelli, analista di intelligence e astrofisico. Ricercatore all'INAF di Bologna e presidente di AIAIG. Sicurezza dello spazio, intelligenza artificiale, geopolitica."
 ---
 
-<section class="hero" id="home">
+<section class="home-hero" id="home">
+    <canvas class="rete-cosmica" aria-hidden="true"></canvas>
 
-    {% include sky.html %}
+    <div class="container home-hero-inner">
+        <div class="home-hero-text">
+            <p class="home-kicker">ANALISTA DI INTELLIGENCE · ASTROFISICO</p>
+            <h1>Cristiano<br>Fanelli</h1>
+            <p class="home-line">Studio la sicurezza: dei satelliti in orbita, delle tecnologie che usiamo ogni giorno, del Paese in cui viviamo.</p>
+            <p class="home-roles">Ricercatore all'INAF di Bologna · Presidente di AIAIG · Docente alla scuola di geopolitica DOMìNI</p>
+        </div>
 
-    <div class="container hero-grid">
+        <figure class="home-portrait">
+            <img
+                src="{{ '/assets/images/ritratto-cristiano-fanelli.jpg' | relative_url }}"
+                alt="Cristiano Fanelli"
+                width="900"
+                height="1125"
+                loading="eager"
+                decoding="async"
+            >
+        </figure>
+    </div>
 
-        <div class="hero-content">
+    <p class="container home-caption">Sullo sfondo: galassie lungo i filamenti della rete cosmica, collegate come i nodi di una rete neurale. Disegnate dal codice.</p>
+</section>
 
-            <p class="eyebrow reveal">Astrofisico all'INAF · Analista di intelligence</p>
-
-            <h1 class="reveal">Cristiano Fanelli</h1>
-
-            <p class="hero-claim reveal">Il futuro non si subisce.<br> Si costruisce insieme.</p>
-
-            <p class="hero-description reveal">
-                Sono astrofisico e analista di intelligence: uso i dati e i metodi dell'intelligence
-                per capire sistemi complessi, dalle stelle agli scenari internazionali. Credo che la
-                conoscenza debba servire a tutti, in un Paese dove il futuro di un ragazzo non dipenda
-                dal conto in banca dei suoi genitori.
-            </p>
-
-            <p class="hero-values reveal">Giustizia · Conoscenza · Responsabilità</p>
-
-            <div class="hero-actions reveal">
-                <a class="button button-primary" href="{{ '/idee/' | relative_url }}">
-                    Le mie idee <span class="arrow" aria-hidden="true">→</span>
+<section class="home-areas" aria-label="Di cosa mi occupo">
+    <div class="container">
+        <ul>
+            <li>
+                <a href="{{ '/spazio-e-sicurezza/' | relative_url }}">
+                    <span class="area-name">Spazio e sicurezza</span>
+                    <span class="area-text">Satelliti, detriti e infrastrutture da cui dipendono navigatori, comunicazioni e soccorsi.</span>
                 </a>
-                <a class="button button-secondary" href="{{ '/chi-sono/' | relative_url }}">Chi sono</a>
-                <a class="button button-secondary" href="{{ '/contatti/' | relative_url }}">Scrivimi</a>
-            </div>
-
-        </div>
-
-        <div class="hero-visual reveal">
-            <div class="hero-photo-frame">
-                <img
-                    src="{{ '/assets/images/ritratto-cristiano-fanelli.jpg' | relative_url }}"
-                    alt="Cristiano Fanelli durante un intervento, in giacca e cravatta"
-                    width="900"
-                    height="1125"
-                    loading="eager"
-                    decoding="async"
-                >
-            </div>
-            <p class="hero-photo-caption">Ricercatore all'Istituto Nazionale di Astrofisica, Bologna</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="proof" aria-label="In breve">
-    <div class="container">
-        <ul class="proof-list">
-            <li><strong>Ascensore sociale</strong>Barista la sera per pagarmi gli studi, oggi ricercatore all'INAF. Per me ha funzionato, oggi è fermo: va rimesso in moto</li>
-            <li><strong>Intelligenza artificiale</strong>Sono responsabile scientifico di un progetto INAF sulle reti neurali</li>
-            <li><strong>Spazio e impresa</strong>Ho co-fondato una startup spaziale, tra i 4 vincitori su 83 al Super Sapiens Day 2022</li>
-            <li><strong>Politiche pubbliche</strong>Ho contribuito a scrivere il documento finale di IDIA sull'intelligenza artificiale</li>
-        </ul>
-    </div>
-</section>
-
-
-<section class="section" id="idee">
-    <div class="container">
-
-        <div class="section-heading reveal">
-            <p class="eyebrow">Le mie idee</p>
-            <h2>Sei temi, un'idea: il progresso deve servire a tutti.</h2>
-            <p>La tecnologia non è neutrale. Può allargare le disuguaglianze o ridurle, dipende da come la governiamo. Questi sono i temi su cui posso dare un contributo concreto.</p>
-        </div>
-
-        <ul class="theme-grid">
-            {% for t in site.data.temi %}
-            <li class="theme-card reveal">
-                <span class="theme-num" aria-hidden="true">{{ forloop.index }}</span>
-                <h3>{{ t.title }}</h3>
-                <p>{{ t.card }}</p>
-                <a class="more" href="{{ '/idee/' | relative_url }}#{{ t.id }}">Cosa propongo →</a>
             </li>
-            {% endfor %}
-        </ul>
-
-    </div>
-</section>
-
-
-<section class="section section-alt" id="perche">
-    <div class="container why-grid">
-
-        <div class="reveal">
-            <p class="eyebrow">Perché mi impegno</p>
-            <h2>Le scelte pubbliche devono tornare a occuparsi delle persone e dei loro problemi reali.</h2>
-            <figure class="why-photo">
-                <img
-                    src="{{ '/assets/images/incontro-intervento.jpg' | relative_url }}"
-                    alt="Cristiano Fanelli interviene al microfono durante un incontro pubblico"
-                    width="1400"
-                    height="933"
-                    loading="lazy"
-                    decoding="async"
-                >
-                <figcaption>Durante un incontro pubblico.</figcaption>
-            </figure>
-        </div>
-
-        <div class="why-text reveal">
-            <p>Da ricercatore vedo ogni giorno quanto talento e quante opportunità sprechiamo per mancanza di una visione del futuro.</p>
-            <p>Credo in un Paese che investa nella conoscenza, garantisca dignità al lavoro e non lasci indietro nessuno. Per me impegnarsi significa ascoltare, partecipare e provare a cambiare concretamente le cose, non limitarsi a criticarle.</p>
-            <p><a class="text-link" href="{{ '/chi-sono/' | relative_url }}">Il mio percorso →</a></p>
-        </div>
-
-    </div>
-
-    <div class="container">
-        <ul class="values-grid">
-            <li class="reveal"><strong>Giustizia</strong>Le opportunità non devono dipendere dalle condizioni in cui nasciamo.</li>
-            <li class="reveal"><strong>Conoscenza</strong>Scienza, istruzione e pensiero critico come strumenti di emancipazione e progresso.</li>
-            <li class="reveal"><strong>Responsabilità</strong>Ogni scelta di oggi ha conseguenze sulla società che lasceremo ai nostri figli e nipoti.</li>
-        </ul>
-    </div>
-</section>
-
-
-<section class="section" id="lavoro">
-    <div class="container">
-
-        <div class="section-heading reveal">
-            <p class="eyebrow">Il mio lavoro</p>
-            <h2>Dalla ricerca alla vita di tutti i giorni.</h2>
-        </div>
-
-        <div class="work-grid">
-            <article class="work-card reveal">
-                <h3>Intelligenza artificiale</h3>
-                <p>All'INAF sviluppo reti neurali che leggono la luce delle stelle e ne ricavano composizione chimica e proprietà fisiche, per ricostruire la storia della nostra Galassia. Sono metodi che si possono applicare anche ad altri dati complessi, come ho fatto con gli oggetti in orbita.</p>
-                <a class="text-link" href="{{ '/ricerca/' | relative_url }}">La ricerca →</a>
-            </article>
-            <article class="work-card reveal">
-                <h3>Spazio e sicurezza</h3>
-                <p>Studio come riconoscere e seguire satelliti e detriti in orbita. Dai satelliti dipendono navigatori, previsioni meteo e soccorsi: proteggerli è un interesse di tutti.</p>
-                <a class="text-link" href="{{ '/spazio-e-sicurezza/' | relative_url }}">Spazio e sicurezza →</a>
-            </article>
-            <article class="work-card reveal">
-                <h3>Analisi e formazione</h3>
-                <p>Mi occupo di space economy, politiche spaziali, tecnologie emergenti e intelligence. Scrivo analisi per centri studi e faccio formazione per enti, scuole e aziende.</p>
-                <a class="text-link" href="{{ '/analisi-e-formazione/' | relative_url }}">Analisi e formazione →</a>
-            </article>
-            <article class="work-card reveal">
-                <h3>Divulgazione</h3>
-                <p>Scrivo su Rivista Futura, faccio didattica all'Università di Bologna e divulgazione ambientale nelle scuole, perché la scienza diventi uno strumento di cittadinanza.</p>
-                <a class="text-link" href="{{ '/scritti/' | relative_url }}">Gli scritti →</a>
-            </article>
-        </div>
-
-    </div>
-</section>
-
-
-<section class="section section-alt" id="scritti">
-    <div class="container">
-
-        <div class="section-heading reveal">
-            <p class="eyebrow">Ultimi scritti</p>
-            <h2>Gli articoli più recenti.</h2>
-        </div>
-
-        {% assign divulgazione = site.data.publications.groups[0] %}
-        {% assign profilo_futura = site.data.publications.profiles[0].url %}
-        <ul class="writing-list reveal">
-            {% for post in site.posts limit: 3 %}{% if post.category != "Nota" %}
             <li>
-                <span class="writing-date">Blog · {{ post.date | date: "%d/%m/%Y" }}</span>
-                <span class="writing-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+                <a href="{{ '/analisi-e-formazione/' | relative_url }}">
+                    <span class="area-name">Intelligence e geopolitica</span>
+                    <span class="area-text">Analisi, report e formazione su scenari internazionali e tecnologie emergenti.</span>
+                </a>
             </li>
-            {% endif %}{% endfor %}
-            {% for it in divulgazione.items limit: 2 %}
             <li>
-                <span class="writing-date">{{ it.venue }}</span>
-                {% assign link = it.url | default: profilo_futura %}<span class="writing-title"><a href="{{ link }}" target="_blank" rel="noopener noreferrer">{{ it.title }}</a></span>
+                <a href="{{ '/ricerca/' | relative_url }}">
+                    <span class="area-name">Intelligenza artificiale</span>
+                    <span class="area-text">Reti neurali per la ricerca all'INAF, e i rischi dell'IA quando aiuta a decidere.</span>
+                </a>
             </li>
-            {% endfor %}
         </ul>
-
-        <p class="section-more"><a class="text-link" href="{{ '/scritti/' | relative_url }}">Tutti gli scritti e le pubblicazioni →</a></p>
-
     </div>
 </section>
 
+<section class="home-tv" aria-label="In TV">
+    <div class="container">
+        <a class="home-tv-link" href="{{ '/media/' | relative_url }}#tv">
+            <img
+                src="{{ '/assets/images/canale-122-studio.jpg' | relative_url }}"
+                alt="Cristiano Fanelli in studio durante una diretta televisiva"
+                width="1350"
+                height="900"
+                loading="lazy"
+                decoding="async"
+            >
+            <span class="home-tv-play">Guarda l'intervento</span>
+        </a>
+        <p class="home-tv-meta"><span>In TV, Canale 122 · novembre 2026</span><a href="{{ '/media/' | relative_url }}">Media e materiali per la stampa</a></p>
+    </div>
+</section>
 
-<section class="cta-band">
-    {% include sky.html %}
-    <div class="container cta-inner">
-        <div>
-            <h2>Un incontro, una scuola, un dibattito?</h2>
-            <p>Parlo volentieri di intelligenza artificiale, spazio, clima e ricerca con associazioni, scuole, amministrazioni e cittadini.</p>
-        </div>
-        <a class="button button-primary" href="{{ '/contatti/' | relative_url }}">Scrivimi <span class="arrow" aria-hidden="true">→</span></a>
+<section class="home-belief">
+    <div class="container">
+        <p class="eyebrow">IN COSA CREDO</p>
+        <blockquote>Tutto ciò che faccio lo faccio per costruire il mondo che meritiamo: un mondo in cui i giovani non abbiano paura del futuro, e in cui la cultura e la conoscenza valgano più del denaro.</blockquote>
+        <a class="text-link" href="{{ '/chi-sono/' | relative_url }}">Chi sono</a>
     </div>
 </section>

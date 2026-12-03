@@ -6,7 +6,7 @@ layout: default
     {% include sky.html %}
     <div class="container page-hero-inner {% if page.content_width == 'wide' %}content-wide{% elsif page.content_width == 'full' %}content-full{% else %}content-narrow{% endif %}">
 
-        {% if page.eyebrow %}
+        {% if page.eyebrow and page.eyebrow != page.title %}
             <p class="eyebrow">{{ page.eyebrow }}</p>
         {% endif %}
 

@@ -6,9 +6,14 @@ permalink: /scritti/
 redirect_from: /publications/
 eyebrow: "Scritti e pubblicazioni"
 description: "Articoli di divulgazione, analisi su spazio e geopolitica e pubblicazioni scientifiche di Cristiano Fanelli."
-intro: "Divulgazione per tutti, analisi su spazio e tecnologia, ricerca scientifica: tre modi di raccontare lo stesso lavoro."
+intro: "Articoli di divulgazione, analisi su spazio e tecnologia, pubblicazioni scientifiche."
 content_width: wide
 ---
+
+<div class="page-links" style="margin-top:0;margin-bottom:2.5rem">
+    <a class="button button-primary" href="{{ '/blog/' | relative_url }}">Blog</a>
+    <a class="button button-secondary" href="{{ '/strumenti/' | relative_url }}">Strumenti interattivi</a>
+</div>
 
 {% assign has_profile = false %}
 {% for p in site.data.publications.profiles %}{% if p.url != '' %}{% assign has_profile = true %}{% endif %}{% endfor %}

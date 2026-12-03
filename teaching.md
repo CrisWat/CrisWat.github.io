@@ -8,7 +8,7 @@ redirect_from:
 section: /ricerca/
 eyebrow: "Didattica e divulgazione"
 description: "Insegnamento all'Università di Bologna e in una scuola di geopolitica, divulgazione scientifica e seminari."
-intro: "Spiegare la scienza e la tecnologia a studenti, professionisti e cittadini è parte del mio lavoro, non un'aggiunta."
+intro: "Insegno all'Università di Bologna e alla scuola di geopolitica DOMìNI, e faccio divulgazione nelle scuole e su Rivista Futura."
 ---
 
 ## Insegnamento

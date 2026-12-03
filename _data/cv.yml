@@ -3,10 +3,11 @@
 # Modifica qui i testi: il layout /cv/ si aggiorna automaticamente.
 # =====================================================================
 
-tagline: "Intelligenza artificiale · Spazio · Astrofisica · Intelligence"
+tagline: "Intelligence · Spazio · Intelligenza artificiale · Astrofisica"
 
 profile: >-
-  Astrofisico con dottorato di ricerca, ricercatore all'INAF di Bologna, specializzato in
+  Presidente di AIAIG, Associazione Italiana Analisti di Intelligence e Geopolitica, da
+  novembre 2026. Astrofisico con dottorato di ricerca, ricercatore all'INAF di Bologna, specializzato in
   intelligenza artificiale e machine learning per l'analisi di segnali e spettri, con esperienza
   in modellazione dei dati e reti neurali. Si occupa di sicurezza e geopolitica dello spazio: algoritmi di IA per
   riconoscere satelliti e detriti in orbita, analisi su economia dello spazio, sicurezza delle
@@ -65,17 +66,23 @@ experience:
       intelligence e Space Economy. Per il Centro Studi AMIStaDeS anche attività di analisi e un
       modulo su teoria dell'intelligence e tecniche di analisi strutturata per il progetto
       europeo Erasmus+ ANALYST.
+  - role: "Presidente"
+    org: "AIAIG — Associazione Italiana Analisti di Intelligence e Geopolitica"
+    place: "Roma, Italia"
+    period: "11/2026 – Attuale"
+    current: true
+    keywords: ["Analisi di intelligence", "Geopolitica", "Formazione"]
+    description: >-
+      Presidente dell'associazione professionale dedicata alla valorizzazione, formazione e
+      tutela degli analisti di intelligence e geopolitica.
   - role: "Consigliere direttivo — Space Intelligence"
     org: "AIAIG — Associazione Italiana Analisti di Intelligence e Geopolitica"
     place: "Roma, Italia"
-    period: "09/2023 – Attuale"
-    current: true
+    period: "09/2023 – 11/2026"
     keywords: ["Analisi geopolitica", "Space Intelligence", "Report tecnico-analitici"]
     description: >-
-      Consigliere direttivo, con delega alla Segreteria Associati, dell'associazione
-      professionale dedicata alla valorizzazione, formazione e tutela degli analisti di
-      intelligence e geopolitica. Fondatore e coordinatore del gruppo Space Intelligence:
-      report tecnico-analitici e formazione dei soci.
+      Consigliere direttivo, con delega alla Segreteria Associati. Fondatore del gruppo
+      Space Intelligence: report tecnico-analitici e formazione dei soci.
   - role: "Assegnista di ricerca in Astrofisica e IA"
     org: "INAF — Istituto Nazionale di Astrofisica"
     place: "Bologna, Italia"

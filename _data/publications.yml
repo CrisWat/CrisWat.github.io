@@ -70,7 +70,7 @@ groups:
         blog: "/blog/2026/05/15/ia-nella-guerra-contemporanea/"
 
   - name: "Analisi su spazio, tecnologia e geopolitica"
-    intro: 'Analisi scritte con altri autori per l''AIAIG e il Centro Studi AMIStaDeS. I report AIAIG sono pubblicati con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>.'
+    intro: 'Analisi scritte con altri autori per AIAIG e il Centro Studi AMIStaDeS. I report AIAIG sono pubblicati con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>.'
     items:
       - year: "2024"
         title: "AI Authority Bias nell'analisi d'intelligence: potenzialità e limiti di una simbiosi strategica nel ciclo informativo"
