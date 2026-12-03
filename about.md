@@ -26,7 +26,7 @@ Nel frattempo ho lavorato al CINECA sul supercalcolo e sono entrato all'INAF: pr
 - **AIAIG.** Da novembre 2026 sono presidente di AIAIG, l'Associazione Italiana Analisti di Intelligence e Geopolitica. Prima ero nel consiglio direttivo, con la delega alla Segreteria Associati, e lì ho fondato il gruppo Space Intelligence.
 - **Ricerca.** Sviluppo reti neurali che leggono gli spettri delle stelle, cioè la loro luce scomposta nei colori, per ricavarne composizione chimica, temperatura e altre proprietà. Sono responsabile scientifico di un progetto INAF su questi metodi.
 - **Spazio e sicurezza.** Studio come osservare e proteggere satelliti e infrastrutture spaziali.
-- **Analisi e formazione.** Sono analista e formatore su space economy, istituzioni e politiche spaziali, tecnologie emergenti e droni, teoria dell'intelligence e tecniche di analisi strutturata. Ho ideato il diploma in Space Intelligence della scuola DOMìNI, dove insegno geopolitica dello spazio, intelligence e Space Economy. [Leggi di più](/analisi-e-formazione/).
+- **Analisi e formazione.** Sono analista e formatore su space economy, istituzioni e politiche spaziali, tecnologie emergenti e droni, teoria dell'intelligence e tecniche di analisi strutturata. Ho ideato il diploma in Space Intelligence della scuola DOMìNI, dove ho insegnato geopolitica dello spazio, intelligence e Space Economy. [Leggi di più](/analisi-e-formazione/).
 - **Divulgazione.** Scrivo su Rivista Futura e HegoMag, faccio didattica all'Università di Bologna e divulgazione ambientale nelle scuole medie e superiori.
 
 ## In cosa credo

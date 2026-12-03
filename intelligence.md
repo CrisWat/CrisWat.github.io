@@ -28,9 +28,9 @@ Le tecnologie a doppio uso, come i satelliti per le comunicazioni, la navigazion
 
 **La vera sfida è garantire la nostra autonomia tecnologica e la sicurezza delle infrastrutture strategiche senza alimentare nuove escalation militari.** Lo spazio deve rimanere un patrimonio dell'umanità, un luogo di ricerca, cooperazione e sviluppo pacifico, da preservare anche per le generazioni future.
 
-## Dove insegno e collaboro
+## Insegnamento e collaborazioni
 
-- **DOMìNI, Scuola di Analisi Geopolitica** del Centro Studi AMIStaDeS: ho ideato il diploma in Space Intelligence e insegno geopolitica dello spazio, intelligence ed economia dello spazio (Space Economy).
+- **DOMìNI, Scuola di Analisi Geopolitica** del Centro Studi AMIStaDeS: ho ideato il diploma in Space Intelligence e ho insegnato geopolitica dello spazio, intelligence ed economia dello spazio (Space Economy).
 - **Centro Studi AMIStaDeS**, centro studi indipendente di analisi geopolitica e relazioni internazionali: ho svolto attività di analisi e formazione e ho curato un modulo sulle tecniche di analisi strutturata per il progetto europeo Erasmus+ ANALYST.
 - **AIAIG, Associazione Italiana Analisti di Intelligence e Geopolitica**: associazione professionale dedicata alla formazione e alla tutela degli analisti. Da novembre 2026 ne sono presidente. Prima ero nel consiglio direttivo, dove ho fondato il gruppo Space Intelligence.
 

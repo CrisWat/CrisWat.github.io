@@ -8,12 +8,12 @@ redirect_from:
 section: /ricerca/
 eyebrow: "Didattica e divulgazione"
 description: "Insegnamento all'Università di Bologna e in una scuola di geopolitica, divulgazione scientifica e seminari."
-intro: "Insegno all'Università di Bologna e alla scuola di geopolitica DOMìNI, e faccio divulgazione nelle scuole e su Rivista Futura."
+intro: "Insegno all'Università di Bologna e faccio divulgazione nelle scuole e su Rivista Futura."
 ---
 
 ## Insegnamento
 
-- **Geopolitica dello spazio, intelligence e Space Economy**, DOMìNI, Scuola di Analisi Geopolitica del Centro Studi AMIStaDeS (dal 2024). Ho ideato il diploma in Space Intelligence della scuola.
+- **Geopolitica dello spazio, intelligence e Space Economy**, DOMìNI, Scuola di Analisi Geopolitica del Centro Studi AMIStaDeS (2024–2026). Ho ideato il diploma in Space Intelligence della scuola.
 - **Modulo sulle tecniche di analisi strutturata**, progetto europeo Erasmus+ ANALYST, Centro Studi AMIStaDeS.
 - **Tutor di Computational Astrophysics and Statistics**, laurea magistrale in Astrofisica e Cosmologia, Università di Bologna (dal 2023).
 - **Tutor di Ottica Astronomica**, laurea in Astronomia, Università di Bologna (2019–2022).

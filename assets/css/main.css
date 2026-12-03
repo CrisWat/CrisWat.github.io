@@ -2832,3 +2832,97 @@ main .home-belief blockquote,
         object-position: 50% 22%;
     }
 }
+
+/* ---------- Rete cosmica in testa alle pagine interne, al CV e agli articoli ---------- */
+
+.page-hero,
+.cv-hero,
+.post-header {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-deep);
+    border-bottom: 0;
+}
+
+.page-hero > .container,
+.cv-hero > .container,
+.post-header > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.cv-hero h1,
+.post-header h1 {
+    color: #fff;
+}
+
+.cv-hero .eyebrow,
+.post-header .eyebrow {
+    color: #9A9AA0;
+}
+
+.cv-tagline {
+    color: #D4D4D8;
+}
+
+.cv-contact,
+.post-meta,
+.post-source {
+    color: #B4B4BA;
+}
+
+.cv-contact a,
+.cv-contact-link,
+.post-source a {
+    color: #fff;
+    border-bottom-color: var(--red-bright);
+}
+
+.cv-contact-email a {
+    color: #fff;
+}
+
+.cv-hero .button-primary {
+    background: #fff;
+    color: var(--ink);
+}
+
+.cv-hero .button-primary:hover {
+    background: #E4E4E7;
+}
+
+.cv-hero .button-secondary {
+    color: #fff;
+    border-color: #fff;
+}
+
+.cv-hero .button-secondary:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* ---------- Contatti nel pie' di pagina ---------- */
+
+.footer-cta {
+    align-items: center;
+}
+
+.footer-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.button-light {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.button-light:hover {
+    border-color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.post-header .post-source {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 0;
+}

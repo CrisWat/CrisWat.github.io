@@ -10,7 +10,7 @@ intro: "Biografia, foto e interventi. Per interviste e richieste di commento puo
 ## Biografia breve
 
 <div class="media-bio">
-<p>Cristiano Fanelli è analista di intelligence e astrofisico. Ricercatore all'INAF di Bologna, sviluppa reti neurali per lo studio delle stelle e per il riconoscimento di satelliti e detriti in orbita. È presidente di AIAIG, l'Associazione Italiana Analisti di Intelligence e Geopolitica, e insegna geopolitica dello spazio alla scuola DOMìNI.</p>
+<p>Cristiano Fanelli è analista di intelligence e astrofisico. Ricercatore all'INAF di Bologna, sviluppa reti neurali per lo studio delle stelle e per il riconoscimento di satelliti e detriti in orbita. È presidente di AIAIG, l'Associazione Italiana Analisti di Intelligence e Geopolitica.</p>
 </div>
 
 ## Biografia estesa
