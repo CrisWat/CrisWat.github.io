@@ -1,7 +1,7 @@
 "use strict";
 
 /* =====================================================================
-   Rete cosmica (v4, discreta): sfondo dell'apertura, delle testate e del
+   Rete cosmica (v5, discreta ma visibile): sfondo dell'apertura, delle testate e del
    pie' di pagina. Le galassie stanno su pareti e filamenti attorno a grandi
    vuoti, come nelle simulazioni cosmologiche; il volume ruota lentamente.
    I collegamenti fra galassie vicine formano una rete su cui ogni tanto
@@ -73,7 +73,7 @@
             for (let i = 0; i < M; i++) seeds.push([(rnd() * 2 - 1) * BX * 1.15, (rnd() * 2 - 1) * BY * 1.3, (rnd() * 2 - 1) * BZ * 1.15]);
 
             const scale = Math.min(1.3, Math.max(0.35, st.w / 1440));
-            const N = Math.round(2600 * opt.dens * scale);
+            const N = Math.round(3400 * opt.dens * scale);
             const P = new Float32Array(N * 3);
             const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
             const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
@@ -245,8 +245,8 @@
                     if (dd < HR * HR) boost = 1 + 0.9 * (1 - Math.sqrt(dd) / HR);
                 }
                 const rad = (0.35 + 0.7 * b) * (0.5 + 0.6 * d);
-                const al = Math.min(0.6, (0.16 + 0.42 * b) * d * boost);
-                const sz = rad * 4.5;
+                const al = Math.min(0.9, (0.28 + 0.62 * b) * d * boost);
+                const sz = rad * 5;
                 ctx.globalAlpha = al;
                 ctx.drawImage(SW, x - sz / 2, y - sz / 2, sz, sz);
                 ctx.globalAlpha = 1;
@@ -269,8 +269,8 @@
                         }
                         const x = px[a.i] + (px[a.j] - px[a.i]) * p;
                         const y = py[a.i] + (py[a.j] - py[a.i]) * p;
-                        ctx.globalAlpha = 0.5 * Math.sin(Math.PI * p) + 0.15;
-                        ctx.drawImage(spr, x - 5, y - 5, 10, 10);
+                        ctx.globalAlpha = 0.7 * Math.sin(Math.PI * p) + 0.2;
+                        ctx.drawImage(spr, x - 6, y - 6, 12, 12);
                         ctx.globalAlpha = 1;
                     }
                 }
