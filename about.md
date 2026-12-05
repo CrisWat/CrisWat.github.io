@@ -37,6 +37,8 @@ Nel frattempo ho lavorato al CINECA sul supercalcolo e sono entrato all'INAF: pr
 
 So quanto devo ai sacrifici della mia famiglia, e so che non tutti hanno lo stesso sostegno. Per questo credo che la possibilità di studiare e di costruirsi un futuro non debba dipendere dal reddito dei genitori.
 
+<p class="page-statement">L'Italia ha il talento per contare nelle scelte che decideranno questo secolo: spazio, intelligenza artificiale, sicurezza. Il punto è smettere di subirle e cominciare a orientarle.</p>
+
 ## Impegno civico
 
 - **Dal 2008** faccio volontariato: prima con Special Olympics a Roma, poi alla Certosa di Bologna, per la cura del cimitero monumentale.
